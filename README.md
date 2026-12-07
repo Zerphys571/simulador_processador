@@ -4,6 +4,13 @@ Simulador em Python de uma arquitetura simples de processador. O programa lê um
 
 ---
 
+## Autores
+
+* **Luis Guilherme Viana Camargo**
+* **Matheus Rodrigues Fioratti da Silva**
+
+---
+
 ## Arquitetura Simulada
 
 * **Memória RAM:** 32 posições (endereços de `0` a `31`) compartilhadas entre instruções e dados.
@@ -50,39 +57,3 @@ O projeto utiliza um arquivo marcador `.simulador_root` na raiz para localizar e
         ├── caminhos.py           # Resolução da raiz e validação de caminhos seguros
         ├── config.py             # Constantes de diretórios e instruções suportadas
         └── logica.py             # Leitura de entrada, ciclo de execução e geração de saídas
-```
-
----
-
-## Como Executar
-
-### Pré-requisitos
-* Python 3.10 ou superior (utiliza apenas a biblioteca padrão: `pathlib` e `time`).
-
-### Passo a passo
-1. Certifique-se de que o arquivo marcador `.simulador_root` exista na pasta raiz do projeto e que a pasta `arquivos/` contenha o arquivo `entrada.txt`.
-2. Escreva as instruções ou valores inteiros iniciais no arquivo `arquivos/entrada.txt` (máximo de 32 entradas; linhas em branco são ignoradas).
-3. Execute o simulador a partir do diretório `src/`:
-
-```bash
-python main.py
-```
-
-4. Confira os arquivos gerados dentro da pasta `arquivos/`:
-   * `unidade_controle.txt`: valor final de `PC` na primeira linha e última instrução (`IR`) na segunda.
-   * `banco_registradores.txt`: valores finais de `R0`, `R1`, `R2` e `R3` (um por linha).
-   * `memoria_ram.txt`: conteúdo final das 32 posições da memória RAM.
-
----
-
-## Exemplo de Arquivo de Entrada (`entrada.txt`)
-
-```text
-LOAD R1, 4
-LOAD R2, 5
-ADD R0, R1, R2
-STORE 6, R0
-10
-25
-0
-HALT
