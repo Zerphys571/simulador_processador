@@ -1,0 +1,78 @@
+Teste 1 : Subtração e desvio condicional
+
+LOAD R0 20
+LOAD R1 21
+SUB R2 R0 R1
+STORE 22 R2
+BNEG 6
+HALT
+MOVE R3 R2
+HALT
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+10
+25
+0
+
+Teste 2: Operações lógicas na ULA
+
+LOAD R0 20
+LOAD R1 21
+AND R2 R0 R1
+OR R3 R0 R1
+STORE 22 R2
+STORE 23 R3
+HALT
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+12
+10
+0
+0
+
+Teste 3: Desvio incondiciona
+
+LOAD R0 20
+BRANCH 5
+LOAD R0 21
+NOP
+HALT
+LOAD R1 21
+ADD R2 R0 R1
+STORE 22 R2
+HALT
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+50
+100
+0
