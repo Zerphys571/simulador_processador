@@ -1,0 +1,32 @@
+RAM[0]: ['LOAD', 'R0', '20']
+RAM[1]: ['BRANCH', '5']
+RAM[2]: ['LOAD', 'R0', '21']
+RAM[3]: ['NOP']
+RAM[4]: ['HALT']
+RAM[5]: ['LOAD', 'R1', '21']
+RAM[6]: ['ADD', 'R2', 'R0', 'R1']
+RAM[7]: ['STORE', '22', 'R2']
+RAM[8]: ['HALT']
+RAM[9]: 0
+RAM[10]: 0
+RAM[11]: 0
+RAM[12]: 0
+RAM[13]: 0
+RAM[14]: 0
+RAM[15]: 0
+RAM[16]: 0
+RAM[17]: 0
+RAM[18]: 0
+RAM[19]: 0
+RAM[20]: 50
+RAM[21]: 100
+RAM[22]: 150
+RAM[23]: 0
+RAM[24]: 0
+RAM[25]: 0
+RAM[26]: 0
+RAM[27]: 0
+RAM[28]: 0
+RAM[29]: 0
+RAM[30]: 0
+RAM[31]: 0

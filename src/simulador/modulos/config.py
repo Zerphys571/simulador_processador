@@ -15,7 +15,7 @@ from pathlib import Path
 from .caminhos import encontrar_raiz
 
 # Caminhos e diretórios do projeto
-MARCADOR_ROOT = ".simulador_root"
+MARCADOR_ROOT = "simulador_root"
 DIR_RAIZ = encontrar_raiz(MARCADOR_ROOT)
 ARQUIVOS = DIR_RAIZ / "arquivos"
 SRC = DIR_RAIZ / "src"
