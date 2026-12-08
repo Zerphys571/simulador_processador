@@ -45,7 +45,7 @@ O projeto utiliza um arquivo marcador `.simulador_root` na raiz para localizar e
 
 ```text
 .
-├── .simulador_root               # Arquivo marcador da raiz do projeto
+├── simulador_root               # Arquivo marcador da raiz do projeto
 ├── arquivos/                     # Arquivos de entrada e relatórios de saída
 │   ├── entrada.txt               # Instruções e dados de entrada (até 32 linhas)
 │   ├── unidade_controle.txt      # Saída: valores finais de PC e IR
